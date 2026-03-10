@@ -1,0 +1,15 @@
+{
+  "WorkspaceID": "dv.ws.3b579630-7406-4f9f-acf4-e8f90ec9cc13",
+  "RepoID": "dv.repo.10fe7e40-a246-4fd7-9361-d2c40e348fb6",
+  "Path": "C:\\Users\\ninja\\Documents\\In \u0026 Out",
+  "AccountID": "Google_115400621691187213922",
+  "BranchID": "dv.branch.1",
+  "BranchName": "main",
+  "CommitID": "dv.commit.2",
+  "Paused": false,
+  "ShouldDownload": false,
+  "RepoName": "In \u0026 Out",
+  "ReadOnly": false,
+  "DigestMethod": "sha1",
+  "OrganizationTier": "NONE"
+}
